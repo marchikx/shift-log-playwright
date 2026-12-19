@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shift log</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Shift log</h1>
+  <form id="shift-form" novalidate>
+    <div class="field"><label for="employee">Employee</label><input id="employee" name="employee" autocomplete="off"></div>
+    <div class="field"><label for="date">Date</label><input id="date" name="date" type="date"></div>
+    <div class="row">
+      <div class="field"><label for="start">Start</label><input id="start" name="start" type="time"></div>
+      <div class="field"><label for="end">End</label><input id="end" name="end" type="time"></div>
+    </div>
+    <p id="error" role="alert" class="error"></p>
+    <button type="submit">Add shift</button>
+  </form>
+
+  <h2>Shifts</h2>
+  <p id="empty">No shifts yet.</p>
+  <ul id="shifts" aria-label="Shifts"></ul>
+
+  <h2>Hours per employee</h2>
+  <table id="report">
+    <thead><tr><th scope="col">Employee</th><th scope="col">Hours</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
